@@ -27,4 +27,3 @@
 - [Восстановление](docs/SYNC.md) · [Безопасность](docs/SECURITY.md)
 - [Проверки](docs/TESTING.md) · [Ограничения](docs/KNOWN_ISSUES.md)
 - [Требования](docs/REQUIREMENTS.md) · [Дорожная карта](docs/ROADMAP.md) · [Изменения](CHANGELOG.md)
-- [Контрибьюторы](CONTRIBUTORS.md)
