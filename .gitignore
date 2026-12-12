@@ -1,0 +1,17 @@
+.env
+*.session*
+*.db*
+*.sqlite*
+*.dpapi
+.runtime/
+.cache/
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+test-results/
+playwright-report/
+*.log

@@ -1,0 +1,18 @@
+[project]
+name = "teledrive-local"
+version = "0.1.0"
+requires-python = ">=3.13,<3.15"
+dependencies = [
+  "fastapi>=0.121", "uvicorn>=0.37", "telethon>=1.42,<2",
+  "sqlalchemy>=2.0", "alembic>=1.16", "pillow>=12",
+  "pywin32>=311; sys_platform == 'win32'", "cryptg>=0.5",
+  "python-dotenv>=1"
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-asyncio", "httpx2", "ruff"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["."]
